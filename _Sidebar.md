@@ -1,8 +1,12 @@
 Graph Data Structure  
 * [Adjacency List](https://github.com/kumarpranav1987/Graph/wiki/Adjacency-List)  
+
 Graph Traversal 
 * BFS
-* DFS
+* DFS  
+
 Graph Types  
-* Undirected Graph
+* Undirected Graph  
+* Directed Graph  
+  * Edge Types  
  
