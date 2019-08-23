@@ -1,3 +1,2 @@
 Graph Data Structure  
-* Adjacency List  
-* Adjacency Matrix  
+* [Adjacency List](https://github.com/kumarpranav1987/Graph/wiki/Adjacency-List) 
