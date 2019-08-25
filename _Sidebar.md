@@ -11,4 +11,5 @@ Graph Types
   * Edge Types  
 * Weighted Graph
   * Weighted Undirected Graph  
-  * Weighted Directed Grapg  
+  * Weighted Directed Graph
+    * Minimum Spanning Tree  
