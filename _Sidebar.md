@@ -1,4 +1,4 @@
-# Graph Data Structure  
+Graph Data Structure  
 * [Adjacency List](https://github.com/kumarpranav1987/Graph/wiki/Adjacency-List)  
 
 Graph Traversal 
@@ -9,4 +9,6 @@ Graph Types
 * Undirected Graph  
 * Directed Graph  
   * Edge Types  
- 
+* Weighted Graph
+  * Weighted Undirected Graph  
+  * Weighted Directed Grapg  
