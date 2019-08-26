@@ -5,4 +5,5 @@ search tree, and it provides the shortest path when all edges have equal weight.
 
 # General Weighted Graph  
 ## Dijkstra'S Algorithm (Single Source Shortest Path) 
-* Edge length should be non negative
+* Edge length should be non negative  
+## Floyd-Warshall all-pairs shortest path  
