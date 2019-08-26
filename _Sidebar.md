@@ -18,5 +18,5 @@ Graph Types
     * Variations of MST  
       * Maximum Spanning Tree  
       * Minumum Product Spanning Tree  
-      * 
+    * Shortest Paths  
 
