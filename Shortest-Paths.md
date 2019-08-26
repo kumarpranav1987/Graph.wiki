@@ -9,3 +9,4 @@ search tree, and it provides the shortest path when all edges have equal weight.
 2. ### BellMan Ford Algorithm (Negative Edge Weight Allowed)   
 ## All Pair Shorted Path   
 1. ### Floyd-Warshall all-pairs shortest path(Negative Edge Weight Allowed)  
+2. ### Johnson's algorithm
