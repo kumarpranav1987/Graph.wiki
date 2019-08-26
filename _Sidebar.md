@@ -9,7 +9,7 @@ Graph Types
 * Undirected Graph  
 * Directed Graph  
   * Edge Types  
-* Weighted Graph
+* [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki/Weighted-Graph)  
   * Equal Weighted Graph  
   * General Weighted Graph
     * Minimum Spanning Tree  
