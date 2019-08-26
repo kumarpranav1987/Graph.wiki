@@ -5,3 +5,4 @@ search tree, and it provides the shortest path when all edges have equal weight.
 
 # General Weighted Graph  
 ## Dijkstra'S Algorithm  
+* Edge length should be non negative
