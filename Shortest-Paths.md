@@ -4,5 +4,5 @@ breadth-first search from s. The minimum-link path is recorded in the breadth-fi
 search tree, and it provides the shortest path when all edges have equal weight.
 
 # General Weighted Graph  
-## Dijkstra'S Algorithm  
+## Dijkstra'S Algorithm (Single Source Shortest Path) 
 * Edge length should be non negative
