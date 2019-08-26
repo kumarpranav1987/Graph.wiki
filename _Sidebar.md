@@ -12,6 +12,11 @@ Graph Types
 * [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki/Weighted-Graph)  
   * Equal Weighted Graph  
   * General Weighted Graph
-    * Minimum Spanning Tree  
+    * Minimum Spanning Tree(MST)    
       * [Prim'S Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Prim'S-Algorithm)    
       * [Kruskal'S Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Kruskal'S-Algorithm)  
+    * Variations of MST  
+      * Maximum Spanning Tree  
+      * Minumum Product Spanning Tree  
+      * 
+
