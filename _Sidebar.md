@@ -13,3 +13,5 @@ Graph Types
   * Weighted Undirected Graph  
   * Weighted Directed Graph
     * Minimum Spanning Tree  
+      * Prim'S Algorithm  
+      * Kruskal'S Algorithm
