@@ -14,4 +14,4 @@ Graph Types
   * General Weighted Graph
     * Minimum Spanning Tree  
       * [Prim'S Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Prim'S-Algorithm)    
-      * Kruskal'S Algorithm
+      * [Kruskal'S Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Kruskal'S-Algorithm)  
