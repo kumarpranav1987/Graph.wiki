@@ -18,5 +18,6 @@ Graph Types
     * Variations of MST  
       * Maximum Spanning Tree  
       * Minumum Product Spanning Tree  
-    * [Shortest Paths](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths)    
+    * [Shortest Paths](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths)  
+      * Dijkstra'S Algorithm   
 
