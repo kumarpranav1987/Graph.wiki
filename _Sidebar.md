@@ -10,8 +10,8 @@ Graph Types
 * Directed Graph  
   * Edge Types  
 * Weighted Graph
-  * Weighted Undirected Graph  
-  * Weighted Directed Graph
+  * Equal Weighted Graph  
+  * General Weighted Graph
     * Minimum Spanning Tree  
       * Prim'S Algorithm  
       * Kruskal'S Algorithm
