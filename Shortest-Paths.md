@@ -10,3 +10,4 @@ search tree, and it provides the shortest path when all edges have equal weight.
 ## All Pair Shorted Path   
 1. ### Floyd-Warshall all-pairs shortest path(Negative Edge Weight Allowed)  
 2. ### Johnson's algorithm
+* Johnson's Algo can also be used for finding Transitive Closure  
