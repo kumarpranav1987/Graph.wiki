@@ -9,7 +9,7 @@ search tree, and it provides the shortest path when all edges have equal weight.
 2. ### BellMan Ford Algorithm
 We can find Shortest Path using BellMan Ford algorithm even when there are negative weight edges, but there should not be any negative weight cycle in the Graph.  
   
-Input: Graph and a source vertex src
+Input: Graph and a source vertex src  
 Output: Shortest distance to all vertices from src. If there is a negative weight cycle, then shortest distances are not calculated, negative weight cycle is reported.
 
 1) This step initializes distances from source to all vertices as infinite and distance to source itself as 0. Create an array dist[] of size |V| with all values as infinite except dist[src] where src is source vertex.
