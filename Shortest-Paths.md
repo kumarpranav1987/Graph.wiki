@@ -6,7 +6,7 @@ search tree, and it provides the shortest path when all edges have equal weight.
 # General Weighted Graph 
 ## Single Source Shortest Path 
 1. ### Dijkstra'S Algorithm (Negative Edge Weight Not Allowed)  
-2. ### BellMan Ford Algorithm (Negative Edge Weight Allowed)   
+2. ### BellMan Ford Algorithm
 Input: Graph and a source vertex src
 Output: Shortest distance to all vertices from src. If there is a negative weight cycle, then shortest distances are not calculated, negative weight cycle is reported.
 
