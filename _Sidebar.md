@@ -20,6 +20,6 @@ Graph Types
       * Minumum Product Spanning Tree  
     * [Shortest Paths](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths)  
       * Dijkstra'S Algorithm   
-      * [BellMan Ford Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths#)  
+      * [BellMan Ford Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths#bellMan-ford-algorithm)  
       * Floyd-Warshall Algorithm
 
