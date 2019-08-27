@@ -22,5 +22,4 @@ Graph Types
       * Dijkstra'S Algorithm   
       * [BellMan Ford Algorithm](https://github.com/kumarpranav1987/Graph/wiki/Shortest-Paths#bellMan-ford-algorithm)  
       * Floyd-Warshall Algorithm  
-
-   * [Max Flow](https://github.com/kumarpranav1987/Graph/wiki/Max-Flow-Problems)
+    * [Max Flow](https://github.com/kumarpranav1987/Graph/wiki/Max-Flow-Problems)
