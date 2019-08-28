@@ -25,4 +25,5 @@ Graph Types
     * [Max Flow](https://github.com/kumarpranav1987/Graph/wiki/Max-Flow-Problems)  
       * Ford-Fulkerson Algorithm  
       * Edmonds-Karp Algorithm  
+      * Dinic's Algorithm  
 
