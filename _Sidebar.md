@@ -26,7 +26,7 @@ Graph Types
       * Ford-Fulkerson Algorithm  
       * Edmonds-Karp Algorithm  
       * Dinic's Algorithm  
-    * Min Cut  
+    * [Min Cut](https://github.com/kumarpranav1987/Graph/wiki/Min-Cut)    
       * Stoer–Wagner algorithm  
       * Karger's algorithm
 
