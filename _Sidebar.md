@@ -2,7 +2,7 @@ Graph Data Structure
 * [Adjacency List](https://github.com/kumarpranav1987/Graph/wiki/Adjacency-List)  
 
 Graph Traversal 
-* BFS
+* [BFS](https://github.com/kumarpranav1987/Graph/wiki/Undirected-Graph)
 * DFS  
 
 Graph Types  
