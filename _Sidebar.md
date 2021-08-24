@@ -4,7 +4,7 @@ Graph Traversal
 * DFS  
 
 Graph Types  
-* [Undirected Graph](https://github.com/kumarpranav1987/Graph/wiki/Undirected-Graph)
+* [Undirected Graph](https://github.com/kumarpranav1987/Graph/wiki#undirected-graph)
 * Directed Graph  
   * Edge Types  
 * [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki/Weighted-Graph)  
