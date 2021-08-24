@@ -2,11 +2,11 @@ Graph Data Structure
 * [Adjacency List](https://github.com/kumarpranav1987/Graph/wiki/Adjacency-List)  
 
 Graph Traversal 
-* [BFS](https://github.com/kumarpranav1987/Graph/wiki/Undirected-Graph)
+* BFS
 * DFS  
 
 Graph Types  
-* Undirected Graph  
+* [Undirected Graph](https://github.com/kumarpranav1987/Graph/wiki/Undirected-Graph)
 * Directed Graph  
   * Edge Types  
 * [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki/Weighted-Graph)  
