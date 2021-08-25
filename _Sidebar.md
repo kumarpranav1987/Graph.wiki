@@ -7,7 +7,7 @@ Graph Types
 * [Undirected Graph](https://github.com/kumarpranav1987/Graph/wiki#undirected-graph)
 * Directed Graph  
   * Edge Types  
-* [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki/Weighted-Graph)  
+* [Weighted Graph](https://github.com/kumarpranav1987/Graph/wiki#weighted-graph)  
   * Equal Weighted Graph  
   * General Weighted Graph
     * Minimum Spanning Tree(MST)    
