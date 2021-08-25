@@ -4,7 +4,7 @@
 ### Graph Traversal 
 * BFS
 * DFS  
-### Undirected Graph
+## Undirected Graph
 * Every edge appears twice in Adjacency List. Edge v-w will appear in v's adjacency and w's adjacency.
 ### Connected Component
 * Find the Number of connected components in an undirected graph. (BFS/DFS/Union Find Can be used to do this)
