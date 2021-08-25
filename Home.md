@@ -9,7 +9,7 @@
 ### Connected Component
 * Find the Number of connected components in an undirected graph. (BFS/DFS/Union Find Can be used to do this)
 * In the Directed graph the equivalent Concept is Strongly Connected Component.(Kosarajus Algorithm)
-#Equal Weighted Graph
+# Weighted Graph
 ### Equal Weighted Graph
 ### General Weighted Graph
 ### Minimum Spanning Tree
